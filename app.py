@@ -41,6 +41,13 @@ def home():
         <div class="footer">
           <p>AHI 504 — Cloud Foundations for Health Informatics</p>
         </div>
+        <h2> About Me </h2>
+        
+          <p> Hello! My name is [Your Name], and I am excited to be part of this course. </p>
+          <p> I have a background in [Your Background], and I am looking forward to learning more about cloud computing and its applications in health informatics. </p>
+          <p> In my free time, I enjoy [Your Hobbies or Interests]. </p>
+          <p> I am eager to collaborate with my classmates and gain hands-on experience in this field. </p>
+      
       </body>
     </html>
     """
